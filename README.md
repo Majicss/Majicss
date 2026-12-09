@@ -8,7 +8,7 @@
 <table>
 <tr>
 <td align="center" width="120">
-<img src="https://github.com/Majicss.png?size=200" alt="Majicss's GitHub avatar" width="100" />
+<img src="assets/about-me-avatar.jpg" alt="Majicss's GitHub avatar" width="100" />
 </td>
 <td>
 
