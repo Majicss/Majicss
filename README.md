@@ -8,15 +8,15 @@
 <table>
 <tr>
 <td align="center" width="120">
-<img src="https://github.com/Majicss.png?size=200" alt="Majicss 的 GitHub 头像" width="100" />
+<img src="https://github.com/Majicss.png?size=200" alt="Majicss's GitHub avatar" width="100" />
 </td>
 <td>
 
-**你好，我是 Majicss** 👋
+**Hi, I'm Majicss** 👋
 
-信息管理与信息系统 · 正在寻找 **AI 产品日常实习**
+I study Information Management and Information Systems, and I'm looking for an **AI product internship**.
 
-[职慧](https://github.com/Majicss/zhihui) · [Bili Analyzer](https://github.com/Majicss/bili-analyzer) · [在线体验校园 H5](https://majicss.github.io/ndzd-h5-demo/)
+[Zhihui](https://github.com/Majicss/zhihui) · [Bili Analyzer](https://github.com/Majicss/bili-analyzer) · [Campus Yearbook Demo](https://majicss.github.io/ndzd-h5-demo/)
 
 </td>
 </tr>
@@ -24,9 +24,9 @@
 
 ### 💭 What I Do
 
-- 🤖 **AI 产品**：关注推荐为什么命中、哪里会失准，以及怎么把结果解释给用户。
-- 📊 **数据分析**：把弹幕和评论放回视频时间轴，找出讨论从哪里开始。
-- 🎨 **交互设计**：同一份校园数据，学生和老师打开后，应该先看到什么？
+- 🤖 **AI products:** I’m interested in why recommendations work, where they miss the mark, and how to explain them to users.
+- 📊 **Data analysis:** I use on-screen comments and discussion threads to see which moments in a video get people talking.
+- 🎨 **Interaction design:** When students and teachers look at the same campus data, what should each group see first?
 
 ## 🛠️ Tech Stack
 
@@ -36,12 +36,12 @@
 ![ECharts](https://img.shields.io/badge/ECharts-AA344D?logo=apacheecharts&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 
-<sub>以上是公开作品里用到的技术。</sub>
+<sub>Tools used in the projects below.</sub>
 
 ## 💼 Selected Projects
 
-|  | 作品 | 做了什么 | 体验 |
+|  | Project | What it does | Demo |
 | :---: | :--- | :--- | :--- |
-| 1 | [**职慧**](https://github.com/Majicss/zhihui#readme) | 给大学生提供 AI 职业咨询和岗位匹配。 | [看演示](https://github.com/Majicss/zhihui/blob/main/docs/defense-demo.md) |
-| 2 | [**Bili Analyzer**](https://github.com/Majicss/bili-analyzer#readme) | 把 B 站弹幕、评论和视频时间轴放在同一页。 | [看演示](https://github.com/Majicss/bili-analyzer/blob/main/docs/defense-demo.md) |
-| 3 | [**校园年度报告 H5**](https://github.com/Majicss/ndzd-h5-demo) | 选学生或老师身份，用演示数据翻完一份校园年册。 | [在线玩](https://majicss.github.io/ndzd-h5-demo/) |
+| 1 | [**Zhihui**](https://github.com/Majicss/zhihui#readme) | Offers AI career guidance and matches university students with job openings. | [Watch demo](https://github.com/Majicss/zhihui/blob/main/docs/defense-demo.md) |
+| 2 | [**Bili Analyzer**](https://github.com/Majicss/bili-analyzer#readme) | Brings Bilibili’s on-screen comments, discussion threads, and video timeline together in one view. | [Watch demo](https://github.com/Majicss/bili-analyzer/blob/main/docs/defense-demo.md) |
+| 3 | [**Campus Yearbook**](https://github.com/Majicss/ndzd-h5-demo) | Flip through an interactive campus yearbook as a student or teacher, using sample data. | [Try it live](https://majicss.github.io/ndzd-h5-demo/) |
