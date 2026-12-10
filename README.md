@@ -16,7 +16,7 @@
 
 AI Product Explorer | ESFJ | ♍ Virgo
 
-📧 Majicsss@163.com · 💬 Majicss · 📕 [Xiaohongshu](https://www.xiaohongshu.com/user/profile/64e098ee000000000100ccc3)
+📧 Majicsss@163.com · 💬 Majicss · 📕 [Redbook](https://www.xiaohongshu.com/user/profile/64e098ee000000000100ccc3)
 
 </td>
 </tr>
@@ -25,10 +25,10 @@ AI Product Explorer | ESFJ | ♍ Virgo
 ### 💭 What I Do
 
 - 🤖 **AI Exploration & AI Products** - AI products, vibe coding, human-AI collaboration, Prompt Engineering, RAG, LLMs & Agents.
-- 🏊 **Swimming** - Laps, not deadlines.
-- 🥕 **Carrot Fantasy** - Cleared every level. The carrots have never been safer.
-- 🎵 **Music Enthusiast** - Pop music on repeat.
-- 🐻 **Joke Bear** - My avatar is Joke Bear, my spirit animal.
+- 🏊 **Swimming** - My favorite way to clear my head. Laps, not deadlines.
+- 🥕 **Carrot Fantasy** - Cleared every single level of Carrot Fantasy. The carrots have never been safer.
+- 🎵 **Music Enthusiast** - Pop music on repeat. A good chorus fixes most moods.
+- 🐻 **Joke Bear** - My avatar is Joke Bear, and honestly, it's my spirit animal. Laugh at yourself first, and nothing can hurt you.
 
 ## 🛠️ Tech Stack
 
