@@ -14,7 +14,11 @@
 
 **Hi, I'm Majicss** 👋
 
-I study Information Management and Information Systems, and I'm looking for an **AI product internship**.
+AI Product Explorer | ESFJ | ♍ Virgo
+
+📧 Majicsss@163.com · 💬 Majicss
+
+I study Information Management and Information Systems.
 
 [Zhihui](https://github.com/Majicss/zhihui) · [Bili Analyzer](https://github.com/Majicss/bili-analyzer) · [Campus Yearbook Demo](https://majicss.github.io/ndzd-h5-demo/)
 
@@ -24,9 +28,11 @@ I study Information Management and Information Systems, and I'm looking for an *
 
 ### 💭 What I Do
 
-- 🤖 **AI products:** I’m interested in why recommendations work, where they miss the mark, and how to explain them to users.
-- 📊 **Data analysis:** I use on-screen comments and discussion threads to see which moments in a video get people talking.
-- 🎨 **Interaction design:** When students and teachers look at the same campus data, what should each group see first?
+- 🤖 **AI Exploration & AI Products** - Embracing AI & human-AI collaboration, vibe coding, exploring Prompt Engineering, RAG, LLMs & Agents — and figuring out why AI products recommend what they do, where they miss, and how to explain it to users.
+- 🏊 **Swimming** - My favorite way to clear my head. Laps, not deadlines.
+- 🥕 **Carrot Fantasy** - Cleared every single level of 保卫萝卜. The carrots have never been safer.
+- 🎵 **Music Enthusiast** - Pop music on repeat. A good chorus fixes most moods.
+- 🐻 **Self-deprecating bear** - My avatar is a 自嘲熊, and honestly, it's my spirit animal. Laugh at yourself first, and nothing can hurt you.
 
 ## 🛠️ Tech Stack
 
@@ -43,5 +49,5 @@ I study Information Management and Information Systems, and I'm looking for an *
 |  | Project | What it does | Demo |
 | :---: | :--- | :--- | :--- |
 | 1 | [**Zhihui**](https://github.com/Majicss/zhihui#readme) | Offers AI career guidance and matches university students with job openings. | [Watch demo](https://github.com/Majicss/zhihui/blob/main/docs/defense-demo.md) |
-| 2 | [**Bili Analyzer**](https://github.com/Majicss/bili-analyzer#readme) | Brings Bilibili’s on-screen comments, discussion threads, and video timeline together in one view. | [Watch demo](https://github.com/Majicss/bili-analyzer/blob/main/docs/defense-demo.md) |
+| 2 | [**Bili Analyzer**](https://github.com/Majicss/bili-analyzer#readme) | Brings Bilibili's on-screen comments, discussion threads, and video timeline together in one view. | [Watch demo](https://github.com/Majicss/bili-analyzer/blob/main/docs/defense-demo.md) |
 | 3 | [**Campus Yearbook**](https://github.com/Majicss/ndzd-h5-demo) | Flip through an interactive campus yearbook as a student or teacher, using sample data. | [Try it live](https://majicss.github.io/ndzd-h5-demo/) |
