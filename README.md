@@ -16,9 +16,7 @@
 
 AI Product Explorer | ESFJ | ♍ Virgo
 
-📧 Majicsss@163.com · 💬 Majicss
-
-[Zhihui](https://github.com/Majicss/zhihui)
+📧 Majicsss@163.com · 💬 Majicss · 📕 [Xiaohongshu](https://www.xiaohongshu.com/user/profile/64e098ee000000000100ccc3)
 
 </td>
 </tr>
@@ -39,8 +37,8 @@ AI Product Explorer | ESFJ | ♍ Virgo
 ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
 ![ECharts](https://img.shields.io/badge/ECharts-AA344D?logo=apacheecharts&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-
-<sub>Tools used in the projects below.</sub>
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
 
 ## 💼 Selected Projects
 
