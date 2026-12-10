@@ -28,11 +28,11 @@ I study Information Management and Information Systems.
 
 ### 💭 What I Do
 
-- 🤖 **AI Exploration & AI Products** - Embracing AI & human-AI collaboration, vibe coding, exploring Prompt Engineering, RAG, LLMs & Agents — and figuring out why AI products recommend what they do, where they miss, and how to explain it to users.
-- 🏊 **Swimming** - My favorite way to clear my head. Laps, not deadlines.
-- 🥕 **Carrot Fantasy** - Cleared every single level of 保卫萝卜. The carrots have never been safer.
-- 🎵 **Music Enthusiast** - Pop music on repeat. A good chorus fixes most moods.
-- 🐻 **Self-deprecating bear** - My avatar is a 自嘲熊, and honestly, it's my spirit animal. Laugh at yourself first, and nothing can hurt you.
+- 🤖 **AI Exploration & AI Products** - AI products, vibe coding, human-AI collaboration, Prompt Engineering, RAG, LLMs & Agents.
+- 🏊 **Swimming** - Laps, not deadlines.
+- 🥕 **Carrot Fantasy** - Cleared every level. The carrots have never been safer.
+- 🎵 **Music Enthusiast** - Pop music on repeat.
+- 🐻 **Joke Bear** - My avatar is Joke Bear, my spirit animal.
 
 ## 🛠️ Tech Stack
 
