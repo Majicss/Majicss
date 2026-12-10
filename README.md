@@ -18,9 +18,7 @@ AI Product Explorer | ESFJ | ♍ Virgo
 
 📧 Majicsss@163.com · 💬 Majicss
 
-I study Information Management and Information Systems.
-
-[Zhihui](https://github.com/Majicss/zhihui) · [Bili Analyzer](https://github.com/Majicss/bili-analyzer) · [Campus Yearbook Demo](https://majicss.github.io/ndzd-h5-demo/)
+[Zhihui](https://github.com/Majicss/zhihui)
 
 </td>
 </tr>
